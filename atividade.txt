@@ -1,0 +1,9 @@
+ATIVIDADE PRÁTICA DE GIT
+Aluno:Elena Paiva Garcia
+Comandos praticados:ngit clone
+git staus
+gitbranch
+git checkout
+git restore
+git add\ ngitcommit
+gitpush
